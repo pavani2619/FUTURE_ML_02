@@ -81,8 +81,7 @@ Faster response handling
 
 🎥 Project Demo
 
-Watch Demo Video (Add your video link here)
-
+Watch Demo Video https://drive.google.com/file/d/1PvwA9_3p1eZkVVD5wc8F6z1KMgFvtlqx/view?usp=drive_link
 
 ---
 
@@ -95,7 +94,7 @@ This project shows how machine learning and NLP can automate customer support pr
 
 👤 Author
 
-Your Name
+PYLA PAVANI
 
 Machine Learning Intern
 
